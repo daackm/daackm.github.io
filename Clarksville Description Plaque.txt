@@ -1,0 +1,26 @@
+Create a Stereo Lithography plaque 140 mm tall by 229mm  wide, with rounded corners and base thickness 1.4mm. 
+Corner Radius is 6mm.  Add through holes in the four corners with a diameter of 2.8mm and displaced 8mm from each corner.  
+Add a border 2mm tall and 2mm wide around the perimeter.  Put a date and time stamp in the comments at the top. 
+Put image file name in the comments at the top.  Make the first paragraph 36 point Liberation Sans Bold with
+the top center of the first paragraph displaced 10mm from the plaque top.
+Make the second and third paragraphs 20 point Noto Sans regular.
+All paragraphs body type centered.  Left and right margins 8mm. Wrap text within paragraphs.
+
+"* Clarksville, MO *
+
+Situated at Lock and Dam 24 on the Mississippi River, this module
+depicts South First Street,
+just South of Howard St.  The six buildings
+west of the train tracks still stand, and based on their facade, five of
+them appear to have been designed by the same architect.  Unfortunately,
+their occupants from the mid 20th century have been lost to time.  The Depot
+is based on drawings collected by local historian, John Andrews.  The Grocery
+ Store is freelanced, as is the Park and the Cold Storage building, which might
+have served to collect the rich harvest of the surrounding orchards
+prior to shipping on the CB&Q.
+
+This module was constructed by David Ackmann, NMRA,
+using TinkerCAD and other custom 3D Printing techniques."
+
+
+

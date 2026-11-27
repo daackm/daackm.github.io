@@ -1,0 +1,16 @@
+Create a Stereo Lithography plaque 25 mm tall by 125mm wide,
+with semicircular ends and base thickness 1.4mm. 
+Add through holes at the center of each of the end semicircles
+with a diameter of 2.8mm.  
+Add a border 1mm tall and 2mm wide around the perimeter. 
+Make the first paragraph 30 point Liberation Sans Bold,
+center justified and placed in the center of the plaque
+vertically and horizontally.
+Make the second paragraph 15 point Noto Sans regular,
+with its right edge aligned with the center of the through hole
+on the right side of the plaque, and
+with its bottom edge placed 3mm from the bottom of the plaque.
+
+"* Clarksville, MO *
+
+#8"
